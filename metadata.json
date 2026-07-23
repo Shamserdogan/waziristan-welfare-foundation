@@ -1,0 +1,6 @@
+{
+  "name": "Waziristan Welfare Foundation",
+  "description": "Humanitarian organization working for health services, emergency ambulance services, agriculture development, and education support in Waziristan, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

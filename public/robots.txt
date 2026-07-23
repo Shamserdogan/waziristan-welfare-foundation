@@ -1,0 +1,8 @@
+# Robots.txt file for Waziristan Welfare Foundation
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Host and Sitemap locations
+Host: https://waziristanwelfare.org
+Sitemap: https://waziristanwelfare.org/sitemap.xml

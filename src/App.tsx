@@ -7,7 +7,7 @@ import LoadingSkeleton from './components/LoadingSkeleton';
 // Premium Utilities Suite
 import { 
   CursorInteraction, 
-  ModernLoadingScreen, 
+  
   StickyControls, 
   LegalModal, 
   CookieConsent, 
@@ -107,8 +107,7 @@ export default function App() {
       {/* Hardware Accelerated cursor follower (disabled on touchscreens) */}
       <CursorInteraction />
 
-      {/* Premium initial entrance loader */}
-      <ModernLoadingScreen />
+      
 
       {/* Dynamic Header with Language & Dark Mode */}
       <Navbar 
